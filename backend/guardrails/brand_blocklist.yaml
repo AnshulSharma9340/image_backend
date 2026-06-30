@@ -1,0 +1,7 @@
+# Brand Keyword Blocklist
+# These terms are rejected in any input field.
+blocked_terms:
+  - "competitorX"
+  - "anotherBrand"
+  - "sensitiveTerm"
+  # Add as required

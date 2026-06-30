@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+.eggs/
+*.egg-info/
+*.egg
+
+# Environment files
+.env
+.env.*
+backend/.env
+backend/.env.*
+
+# Local uploads and artifacts
+backend/temp_uploads/
+backend.zip
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
